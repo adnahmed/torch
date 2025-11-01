@@ -1,0 +1,3 @@
+[submodule "tools/Auto-eD"]
+	path = tools/Auto-eD
+	url = https://github.com/lindseysbrown/Auto-eD.git
